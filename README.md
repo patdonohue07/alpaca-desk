@@ -94,7 +94,7 @@ or press 1-9, 0, -, =, [.
 
 ## What only this desk has
 
-These come from my own research program (C-series, Sept-Dec 2026: 458 preregistered tests, 262 failed, 31 passed).
+These come from my own research program ([C-series](https://github.com/patdonohue07/paper-strategies): 466 preregistered tests since Sept 2026, 265 failed, 33 passed; the full ledger is public).
 They are why the desk is hard to copy.
 
 - **A rule with a paper trail.** C125 searched 105,765 option-strategy variants (2012-19) with Benjamini-Hochberg control,
