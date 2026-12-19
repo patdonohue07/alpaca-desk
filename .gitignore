@@ -1,0 +1,15 @@
+.venv/
+.venv-alpaca/
+state/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+# personal drafts and one-off scripts: kept on this Mac, not published
+docs/SEND_KIT.md
+docs/FRAMING.md
+docs/FORUM_POST.md
+docs/VIDEO.md
+bin/demo-order
+.DS_Store
+.Rhistory

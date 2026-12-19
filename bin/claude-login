@@ -1,0 +1,9 @@
+#!/bin/zsh
+# One-time: sign Claude Code in to your Claude plan, so the desk's agents run on your subscription (no API credits).
+# Uses DESK_CLAUDE_BIN, else `claude` on PATH, else the newest Claude Code bundled with the Claude desktop app.
+B="$DESK_CLAUDE_BIN"
+[ -z "$B" ] && B=$(command -v claude 2>/dev/null)
+[ -z "$B" ] && B=$(ls -d "$HOME/Library/Application Support/Claude/claude-code"/*/*/claude.app/Contents/MacOS/claude 2>/dev/null | sort -V | tail -1)
+[ -z "$B" ] && { echo "No Claude Code found. Install it: https://claude.com/claude-code"; exit 1; }
+echo "Signing in with: $B"
+exec env -u ANTHROPIC_API_KEY -u ANTHROPIC_BASE_URL -u ANTHROPIC_AUTH_TOKEN -u CLAUDE_CODE_SIMPLE "$B" auth login --claudeai

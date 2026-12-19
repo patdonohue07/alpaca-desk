@@ -1,0 +1,7 @@
+anthropic>=2.22
+mcp>=2.3
+numpy>=2.0
+scipy>=1.14
+matplotlib>=3.9
+pytest>=8
+# Alpaca's official MCP server runs in its own environment: pip install alpaca-mcp-server  (into .venv-alpaca)
